@@ -17,7 +17,7 @@ func main() {
 	userRepo := repository.NewUserRepository(db)
 
 	email := "tonggisim28@gmail.com"
-	rawPassword := "adminn123"
+	rawPassword := "*******"
 
 	// 1. SEEDING ADMIN (Diperbaiki agar tidak menghentikan seluruh proses)
 	if _, err := userRepo.FindByEmail(email); err == nil {
